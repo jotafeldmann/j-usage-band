@@ -1,6 +1,6 @@
 {
   "name": "j-usage-band",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Always-visible plan usage and context meters above the Claude Code prompt",
   "author": { "name": "jotafeldmann", "url": "https://github.com/jotafeldmann" },
   "repository": "https://github.com/jotafeldmann/j-usage-band",
