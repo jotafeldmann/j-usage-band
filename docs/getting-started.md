@@ -8,8 +8,13 @@
 
 ## Install
 
-Follow the [README](../README.md#install). A mod loads when a session starts, so sessions that were already open do
-not show it: quit the app and open it again, or start a new session and send a message.
+1. Follow the [README](../README.md#install).
+2. Start a **new session**. Claude Code loads a mod when a session starts, so one that was already open does not show
+   the band, and after an update it keeps the old version. To refresh the open ones too, quit the app fully and open
+   it again.
+3. The band is there right away, with `–` in each meter. Send a message, and the figures arrive with the reply.
+
+![The band in a new session, before the first reply](new-session.png)
 
 ## Reading the band
 
@@ -38,7 +43,8 @@ app. Do not also install the plugin, or it will be loaded from two places.
 
 ## Troubleshooting
 
-- **No band at all:** the session started before the mod was installed. Quit the app fully and open it again.
+- **No band at all, or an old version of it:** the session started before the mod was installed or updated. Start a new
+  session, or quit the app fully and open it again.
 - **Only `–`:** send a message; the figures arrive with the reply.
 - **The band is gone for a moment:** a Claude Code survey uses the same place. The band comes back after it.
 

@@ -29,8 +29,12 @@ Answer `y` to add the marketplace, then choose the user scope to have it in ever
 claude plugin install j-usage-band --marketplace jotafeldmann/j-usage-band
 ```
 
-Then start a new session and send a message. If the band does not show, see
-[Troubleshooting](docs/getting-started.md#troubleshooting).
+**Then start a new session.** The band only appears in sessions started after the install, and the same goes for
+updates: a session that was already open keeps what it had. It starts with `–` and fills in after the first reply:
+
+![The band in a new session, before the first reply](docs/new-session.png)
+
+Still no band? See [Troubleshooting](docs/getting-started.md#troubleshooting).
 
 ## Develop
 
