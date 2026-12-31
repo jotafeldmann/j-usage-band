@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { margin: 0; background: #1f1f1f; color: #efefef; font: 14px system-ui, sans-serif; }
+  main { padding: 28px 32px; }
+  .band { display: flex; gap: 28px; padding: 0 6px 12px; }
+  .meter { display: flex; align-items: center; gap: 9px; color: #9b9b9b; }
+  .meter b { color: #efefef; font-weight: 500; }
+  .bar { width: 64px; height: 5px; border-radius: 3px; background: #4a4a4a; overflow: hidden; }
+  .bar i { display: block; height: 100%; }
+  .prompt { background: #303030; border: 1px solid #444; border-radius: 14px; padding: 18px; color: #9b9b9b; }
+</style>
+<main>
+  <div class="band">
+    <div class="meter">5h <span class="bar"><i style="width:42%;background:#7aa2f7"></i></span><b>42%</b></div>
+    <div class="meter">Week <span class="bar"><i style="width:76%;background:#e0af4f"></i></span><b>76%</b></div>
+    <div class="meter">Context <span class="bar"><i style="width:9%;background:#7aa2f7"></i></span><b>9%</b></div>
+  </div>
+  <div class="prompt">Type a message</div>
+</main>

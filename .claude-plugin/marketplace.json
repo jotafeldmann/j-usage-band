@@ -1,0 +1,11 @@
+{
+  "name": "j-usage-band",
+  "owner": { "name": "jotafeldmann" },
+  "plugins": [
+    {
+      "name": "j-usage-band",
+      "source": "./",
+      "description": "Always-visible plan usage and context meters above the Claude Code prompt"
+    }
+  ]
+}
